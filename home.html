@@ -699,6 +699,7 @@ function startQrCode() {
 }
 
 function showQrCode(csrfToken) {
+ 
   $.ajax({
     url: '/login/generate-qrcode',
     method: "POST",
